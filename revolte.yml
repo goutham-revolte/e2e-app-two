@@ -10,3 +10,5 @@ revolte:
         mystery1:
           type: mystery-service
           note: keep-me-too
+    staging:
+      branch: revolte-branch-46bd2a25

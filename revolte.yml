@@ -1,0 +1,7 @@
+revolte:
+  version: '1.0'
+  project: E2E Build Project
+  appName: e2e-app-two
+  env:
+    production:
+      branch: main

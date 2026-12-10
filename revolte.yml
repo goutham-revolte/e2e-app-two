@@ -2,6 +2,11 @@ revolte:
   version: '1.0'
   project: E2E Build Project
   appName: e2e-app-two
+  customKey: keep-me
   env:
     production:
       branch: main
+      services:
+        mystery1:
+          type: mystery-service
+          note: keep-me-too
